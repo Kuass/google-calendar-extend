@@ -6,33 +6,23 @@ A Chrome extension that makes Google Calendar more visually organized.
 
 ## 기능 / Features
 
-### 🎨 주말 하이라이트 / Weekend Highlight
-- 일요일: 연한 빨간색 배경 / Sunday: Light red background
-- 토요일: 연한 파란색 배경 / Saturday: Light blue background
+- 라이트·다크 모드에 맞춰 주말 배경을 표시합니다. / Weekend colors follow the calendar theme.
+- 월간 화면에서 중복 일정을 합치고, 확인한 ‘더보기’ 일정은 날짜 칸에 바로 표시합니다. / The month view merges duplicates and displays verified overflow events inline.
+- 일정을 클릭하면 같은 탭에서 Google 캘린더의 기본 상세창이 열립니다. / Events open in the native detail popup in the same tab.
+- 같은 날의 본사와 직장 표시는 한 줄에 배치하고, 사람별 아이콘은 유지합니다. / Headquarters and office entries share one row, with individual icons preserved.
 
-주간 뷰에서 주말을 한눈에 구분할 수 있습니다.
-
-Easily distinguish weekends at a glance in the weekly view.
-
-### 🔗 중복 일정 병합 / Merge Duplicate Events
-여러 캘린더에 동일한 일정이 있을 때 (예: 개인 + 업무 캘린더에 같은 미팅):
-
-When the same event exists in multiple calendars (e.g., same meeting in personal + work calendar):
-
-- 중복 일정을 하나로 합쳐서 표시 / Merges duplicate events into one
-- 각 캘린더의 색상을 그라데이션으로 표현 / Shows each calendar's color as a gradient
-- 캘린더 공간을 효율적으로 사용 / Uses calendar space efficiently
+[1.0.0과 1.1.0 비교 / Release notes](CHANGELOG.md)
 
 ## 설치 방법 / Installation
 
-1. 이 저장소를 클론하거나 다운로드 / Clone or download this repository
+1. ZIP 파일을 압축 해제하거나 이 저장소를 클론합니다. / Extract the ZIP or clone this repository.
    ```bash
    git clone https://github.com/Kuass/google-calendar-extend.git
    ```
 2. Chrome에서 `chrome://extensions/` 접속 / Open `chrome://extensions/` in Chrome
 3. 우측 상단 "개발자 모드" 활성화 / Enable "Developer mode" in the top right
 4. "압축해제된 확장 프로그램을 로드합니다" 클릭 / Click "Load unpacked"
-5. 다운로드한 폴더 선택 / Select the downloaded folder
+5. `manifest.json`이 있는 폴더를 선택합니다. / Select the folder containing `manifest.json`.
 
 ## 사용 방법 / Usage
 

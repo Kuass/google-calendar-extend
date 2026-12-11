@@ -1,16 +1,17 @@
 {
   "manifest_version": 3,
   "name": "Google Calendar Extend",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Google Calendar 확장 프로그램",
   "permissions": [
-    "activeTab"
+    "activeTab",
+    "storage"
   ],
   "content_scripts": [
     {
       "matches": ["https://calendar.google.com/*"],
       "js": ["content.js"],
-      "run_at": "document_end"
+      "run_at": "document_start"
     }
   ],
   "icons": {
